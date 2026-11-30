@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.3.1",
-  "date": "2026-11-18T18:50:38.558Z",
-  "notes": "Every programming language now has 10 stages, from beginner to advanced. Each stage ends with a boss and there is a final challenge at the end. That is about 46 lessons per language, up from 23. Lua also gets a FiveM stage. Your progress carries over.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.3.1/ORBIT.Academy.Setup.1.3.1.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.3.1/ORBIT.Academy.Setup.1.3.1.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.3.1/ORBIT.Academy.Portable.1.3.1.exe",
-  "size": 101304615,
-  "sha512": "4phkfB1SC+DTLgPDXI7B0Yw2hqXBFTB9TY4v9izlzgHy7zbsR8yLGLF1vDD0k+IZbQ4qqzQ1tumx+XUIffCvDA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.3.1"
+  "version": "1.4.0",
+  "date": "2026-11-30T21:47:54.155Z",
+  "notes": "A new Workshop in the Dojo: write tests that catch broken code, review real code for bugs and security holes, fix debugging cases, read real code with a guide, solve one problem in three languages, practise interview questions against the clock and build capstone projects from a spec. A five minute placement test plans your next three weeks. Every topic has Explain it back, the Web 101 lab adds attack then defend, and a mistake log brings your errors back to practise. Lessons get clearer error messages and a hint ladder, and the whole app is calmer and easier to read.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.4.0/ORBIT.Academy.Setup.1.4.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.4.0/ORBIT.Academy.Setup.1.4.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.4.0/ORBIT.Academy.Portable.1.4.0.exe",
+  "size": 101336139,
+  "sha512": "udQa8th7PF0PxWPwdHfOHEskOy7u9W4PvkgurfE0GLLIpcOzAspaBzJIpqWZJ4/KYgQXy5yeNMlZYI9zFBNQJg==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.4.0"
 }
