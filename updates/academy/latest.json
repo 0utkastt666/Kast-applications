@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.4.0",
-  "date": "2026-11-30T21:47:54.155Z",
-  "notes": "A new Workshop in the Dojo: write tests that catch broken code, review real code for bugs and security holes, fix debugging cases, read real code with a guide, solve one problem in three languages, practise interview questions against the clock and build capstone projects from a spec. A five minute placement test plans your next three weeks. Every topic has Explain it back, the Web 101 lab adds attack then defend, and a mistake log brings your errors back to practise. Lessons get clearer error messages and a hint ladder, and the whole app is calmer and easier to read.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.4.0/ORBIT.Academy.Setup.1.4.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.4.0/ORBIT.Academy.Setup.1.4.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.4.0/ORBIT.Academy.Portable.1.4.0.exe",
-  "size": 101336139,
-  "sha512": "udQa8th7PF0PxWPwdHfOHEskOy7u9W4PvkgurfE0GLLIpcOzAspaBzJIpqWZJ4/KYgQXy5yeNMlZYI9zFBNQJg==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.4.0"
+  "version": "1.5.0",
+  "date": "2026-11-30T22:44:23.190Z",
+  "notes": "Lessons now explain why an answer is wrong and teach the right one, and every idea in every topic has a deeper explanation. About half the questions are now written answers, including full lines of code. New in the Dojo: a robot game where your code plays out live. Picture explanations for every coding idea, a notes panel, research based break reminders with a chime, and your progress is backed up before every update.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Setup.1.5.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Setup.1.5.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Portable.1.5.0.exe",
+  "size": 101423487,
+  "sha512": "Drbvv0tqvEO3oNnR3MGH5aD74omPLEW8ELXhKtlM3k/p096N0VkpTvNobnbYkSqrPgATqfBQDIkBJuOaVWo7mQ==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.5.0"
 }
