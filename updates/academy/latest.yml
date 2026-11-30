@@ -1,8 +1,8 @@
-version: 1.5.0
+version: 1.6.0
 files:
-  - url: https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Setup.1.5.0.exe
-    sha512: Drbvv0tqvEO3oNnR3MGH5aD74omPLEW8ELXhKtlM3k/p096N0VkpTvNobnbYkSqrPgATqfBQDIkBJuOaVWo7mQ==
-    size: 101423487
-path: https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Setup.1.5.0.exe
-sha512: Drbvv0tqvEO3oNnR3MGH5aD74omPLEW8ELXhKtlM3k/p096N0VkpTvNobnbYkSqrPgATqfBQDIkBJuOaVWo7mQ==
-releaseDate: '2026-11-30T22:44:22.598Z'
+  - url: https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Setup.1.6.0.exe
+    sha512: NLjwwlW168MnXyOVqX2IIZ3tzXOnfPaQLOYVF7aXQ455eKlW6UAzZavclVPv6IcGd/vYa1flckoSalP+2b5QEQ==
+    size: 107285407
+path: https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Setup.1.6.0.exe
+sha512: NLjwwlW168MnXyOVqX2IIZ3tzXOnfPaQLOYVF7aXQ455eKlW6UAzZavclVPv6IcGd/vYa1flckoSalP+2b5QEQ==
+releaseDate: '2026-11-30T23:49:32.173Z'

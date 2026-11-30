@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.5.0",
-  "date": "2026-11-30T22:44:23.190Z",
-  "notes": "Lessons now explain why an answer is wrong and teach the right one, and every idea in every topic has a deeper explanation. About half the questions are now written answers, including full lines of code. New in the Dojo: a robot game where your code plays out live. Picture explanations for every coding idea, a notes panel, research based break reminders with a chime, and your progress is backed up before every update.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Setup.1.5.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Setup.1.5.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.5.0/ORBIT.Academy.Portable.1.5.0.exe",
-  "size": 101423487,
-  "sha512": "Drbvv0tqvEO3oNnR3MGH5aD74omPLEW8ELXhKtlM3k/p096N0VkpTvNobnbYkSqrPgATqfBQDIkBJuOaVWo7mQ==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.5.0"
+  "version": "1.6.0",
+  "date": "2026-11-30T23:49:32.832Z",
+  "notes": "Real Lua and Python now run inside the app: in the robot game, in two new write and run courses, and when you write code in lessons. New FiveM practice server with pretend players, a live console and a cheater to stop. Guided build projects over a few days: your own website, a Discord bot and a FiveM bank resource, with the finished files to download. Robot challenges and live games now appear inside lessons for every area, including firewalls, packet routing, CSS and SQL. Hints now jog your memory one step at a time, notes are organised notebooks that hide an answer while you are being tested on it, and a weekly summary gives you a 3 minute catch up on what you keep mixing up. Also new: a Spotify player, text size, a dyslexia friendly font, read aloud, review reminders, calmer lesson screens, a new loading screen and kinder streaks with a weekly rest day.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Setup.1.6.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Setup.1.6.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Portable.1.6.0.exe",
+  "size": 107285407,
+  "sha512": "NLjwwlW168MnXyOVqX2IIZ3tzXOnfPaQLOYVF7aXQ455eKlW6UAzZavclVPv6IcGd/vYa1flckoSalP+2b5QEQ==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.6.0"
 }
