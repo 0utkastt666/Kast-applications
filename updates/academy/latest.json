@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.9.0",
-  "date": "2026-12-01T02:23:33.205Z",
-  "notes": "ORBIT apps are moving to a one time purchase. Sign in with your free KASTT account to keep using them. When paid mode starts you get 7 days free, then each app is a one time purchase with every update included, or unlock it with a gift code. Also a quieter sound, an updated licence and full open source credits.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.0/ORBIT.Academy.Setup.1.9.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.0/ORBIT.Academy.Setup.1.9.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.0/ORBIT.Academy.Portable.1.9.0.exe",
-  "size": 107333171,
-  "sha512": "2rPkW9s+VOigZGWfkt/Row9hwRhjGOyp23AfPMYVs55KRl65AWtmuLLu18zIkeqK08hLNbPVR8pixSqK9tEaLw==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.9.0"
+  "version": "1.9.1",
+  "date": "2026-12-01T04:06:59.999Z",
+  "notes": "Updates and installs from the More apps button now use your KASTT account, so only people who own an app can download it. Stay signed in to keep getting updates.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.1/ORBIT.Academy.Setup.1.9.1.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.1/ORBIT.Academy.Setup.1.9.1.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.1/ORBIT.Academy.Portable.1.9.1.exe",
+  "size": 107333057,
+  "sha512": "A+4kRThpANsN0BgEJp+UoVepibctQ1hCcyOPeKraWQ9WRe9JGGthplqDFIo1k+kuemJAsJXS+myFLFW3o5B1gA==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.9.1"
 }

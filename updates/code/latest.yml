@@ -1,8 +1,8 @@
-version: 1.4.0
+version: 1.4.1
 files:
-  - url: https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.0/ORBIT.Code.Setup.1.4.0.exe
-    sha512: lIaY/vb2R0mxMs9KZkih7n9T/gdoKBT3DJ5nY7mc8mY1/MBCqHHjgyDT6jNbmYUU0pJNBNoTTDosBHgqMzZkyA==
-    size: 104164406
-path: https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.0/ORBIT.Code.Setup.1.4.0.exe
-sha512: lIaY/vb2R0mxMs9KZkih7n9T/gdoKBT3DJ5nY7mc8mY1/MBCqHHjgyDT6jNbmYUU0pJNBNoTTDosBHgqMzZkyA==
-releaseDate: '2026-12-01T02:23:32.576Z'
+  - url: https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Setup.1.4.1.exe
+    sha512: qkXkYLGa9jSlETrU1k41PjDyAbY5eDIV+GU4nxpzAA06q7S38vDoIY27PibwnuIVomAFSkzdzV3ByaAB9YT7pg==
+    size: 104164522
+path: https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Setup.1.4.1.exe
+sha512: qkXkYLGa9jSlETrU1k41PjDyAbY5eDIV+GU4nxpzAA06q7S38vDoIY27PibwnuIVomAFSkzdzV3ByaAB9YT7pg==
+releaseDate: '2026-12-01T04:06:59.336Z'

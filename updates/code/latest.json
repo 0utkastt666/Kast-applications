@@ -1,13 +1,13 @@
 {
   "app": "code",
   "name": "ORBIT Code",
-  "version": "1.4.0",
-  "date": "2026-12-01T02:23:58.679Z",
-  "notes": "ORBIT apps are moving to a one time purchase. Sign in with your free KASTT account to keep using them. When paid mode starts you get 7 days free, then each app is a one time purchase with every update included, or unlock it with a gift code. Also a quieter sound, an updated licence and full open source credits.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.0/ORBIT.Code.Setup.1.4.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.0/ORBIT.Code.Setup.1.4.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.0/ORBIT.Code.Portable.1.4.0.exe",
-  "size": 104164406,
-  "sha512": "lIaY/vb2R0mxMs9KZkih7n9T/gdoKBT3DJ5nY7mc8mY1/MBCqHHjgyDT6jNbmYUU0pJNBNoTTDosBHgqMzZkyA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/code_v1.4.0"
+  "version": "1.4.1",
+  "date": "2026-12-01T04:07:22.404Z",
+  "notes": "Updates and installs from the More apps button now use your KASTT account, so only people who own an app can download it. Stay signed in to keep getting updates.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Setup.1.4.1.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Setup.1.4.1.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Portable.1.4.1.exe",
+  "size": 104164522,
+  "sha512": "qkXkYLGa9jSlETrU1k41PjDyAbY5eDIV+GU4nxpzAA06q7S38vDoIY27PibwnuIVomAFSkzdzV3ByaAB9YT7pg==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/code_v1.4.1"
 }
