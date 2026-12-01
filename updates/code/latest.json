@@ -1,13 +1,13 @@
 {
   "app": "code",
   "name": "ORBIT Code",
-  "version": "1.4.1",
-  "date": "2026-12-01T04:07:22.404Z",
-  "notes": "Updates and installs from the More apps button now use your KASTT account, so only people who own an app can download it. Stay signed in to keep getting updates.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Setup.1.4.1.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Setup.1.4.1.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.4.1/ORBIT.Code.Portable.1.4.1.exe",
-  "size": 104164522,
-  "sha512": "qkXkYLGa9jSlETrU1k41PjDyAbY5eDIV+GU4nxpzAA06q7S38vDoIY27PibwnuIVomAFSkzdzV3ByaAB9YT7pg==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/code_v1.4.1"
+  "version": "1.5.0",
+  "date": "2026-12-01T05:01:33.056Z",
+  "notes": "New name: KASTT ORBIT. A Help button in the bottom corner for questions, bug reports and a list of every update. If something breaks the app can send the error to Outkastt, only if you say yes. The account menu shows what you own.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.5.0/ORBIT.Code.Setup.1.5.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.5.0/ORBIT.Code.Setup.1.5.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/code_v1.5.0/ORBIT.Code.Portable.1.5.0.exe",
+  "size": 104167578,
+  "sha512": "fObh3k5G1upn5yOjl3sifTTF839429qaiMHPElhTBTwLv11gDFOvd8hGEp18ceJT/NfXICGCwh7k581jwOcyXA==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/code_v1.5.0"
 }

@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.9.2",
-  "date": "2026-12-01T04:30:03.427Z",
-  "notes": "New ways to learn: pick Watch, Read or Do for each lesson, a three step hint ladder, your quiz mistakes come back in daily review, a calmer focus mode with short pauses, and story mode with two campaigns, Space station and Heist crew. Find them under Learning comfort.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.2/ORBIT.Academy.Setup.1.9.2.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.2/ORBIT.Academy.Setup.1.9.2.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.2/ORBIT.Academy.Portable.1.9.2.exe",
-  "size": 107338092,
-  "sha512": "ntrGeDiS6vrmbKlsML2lo6P7o4MdSEYUF1T/8DaHmbhe/zU4BkHsbN9dZR/V6HHw2RlpgLOOYlXloPHUSz1fxA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.9.2"
+  "version": "1.10.0",
+  "date": "2026-12-01T05:01:09.736Z",
+  "notes": "New name: KASTT ORBIT. A Help button in the bottom corner for questions, bug reports and a list of every update. If something breaks the app can send the error to Outkastt, only if you say yes. The account menu shows what you own.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.10.0/ORBIT.Academy.Setup.1.10.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.10.0/ORBIT.Academy.Setup.1.10.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.10.0/ORBIT.Academy.Portable.1.10.0.exe",
+  "size": 107341495,
+  "sha512": "23ZCEzg2se7KQpyf0ZDfn0O95llMjC8KF4OgnQsBu4ot/bHptaPNuxQzvCMBELPQUhPr3QUH4osbKLhh9yBGGA==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.10.0"
 }
