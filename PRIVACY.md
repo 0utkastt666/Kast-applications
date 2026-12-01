@@ -85,4 +85,4 @@ If we change what we collect or how we use it, we will update this page and the 
 
 ## Contact
 
-The controller of your data is Outkastt, a sole trader in Ireland trading as KASTT. Privacy questions or requests: join the [KASTT Discord](https://discord.gg/bnbzwtfwSu) and message the team.
+The controller of your data is Outkastt, a sole trader in Ireland trading as KASTT. Privacy questions or requests: email [vigileyeie@hotmail.com](mailto:vigileyeie@hotmail.com), or join the [KASTT Discord](https://discord.gg/bnbzwtfwSu) and message the team.

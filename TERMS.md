@@ -92,4 +92,4 @@ These terms are governed by the laws of Ireland, and the courts of Ireland have 
 
 ## Contact
 
-The apps and KASTT accounts are provided by Outkastt, a sole trader in Ireland trading as KASTT. Questions about these terms or a purchase: join the [KASTT Discord](https://discord.gg/bnbzwtfwSu) and message the team.
+The apps and KASTT accounts are provided by Outkastt, a sole trader in Ireland trading as KASTT. Questions about these terms or a purchase: email [vigileyeie@hotmail.com](mailto:vigileyeie@hotmail.com), or join the [KASTT Discord](https://discord.gg/bnbzwtfwSu) and message the team.
