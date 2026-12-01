@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.11.0",
-  "date": "2026-12-01T05:08:45.327Z",
-  "notes": "New tabs: Paths, Arcade, Workshop, Review and Progress. Earn certificates, play a daily challenge, make flashcards, use a study timer, pick a colour theme, and your progress now saves to your KASTT account.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.11.0/ORBIT.Academy.Setup.1.11.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.11.0/ORBIT.Academy.Setup.1.11.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.11.0/ORBIT.Academy.Portable.1.11.0.exe",
-  "size": 107352627,
-  "sha512": "ypfwCnu3R3BVjMcRW32h926/zH/IyseW66afF3EKxcOQ+1hIfrzrmgVfYpqdojV6y+OjJknz8ZaxnlCru+vb/Q==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.11.0"
+  "version": "1.12.0",
+  "date": "2026-12-01T05:27:06.126Z",
+  "notes": "149 achievements to collect, from Bronze to Platinum, with secret ones and bonus XP for each. The Learn panel shows the ones you are closest to, and Progress has the full shelf.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.12.0/ORBIT.Academy.Setup.1.12.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.12.0/ORBIT.Academy.Setup.1.12.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.12.0/ORBIT.Academy.Portable.1.12.0.exe",
+  "size": 107356460,
+  "sha512": "Qz9ZFoU+RkSdA/QPee70o9B6V2AdGQY6UndC70o78jiXLNTk6nwgIQIP4xECQ44xEkeNyEy4hJtFA9ECEKHmgQ==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.12.0"
 }
