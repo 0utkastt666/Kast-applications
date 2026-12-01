@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.6.0",
-  "date": "2026-11-30T23:49:32.832Z",
-  "notes": "Real Lua and Python now run inside the app: in the robot game, in two new write and run courses, and when you write code in lessons. New FiveM practice server with pretend players, a live console and a cheater to stop. Guided build projects over a few days: your own website, a Discord bot and a FiveM bank resource, with the finished files to download. Robot challenges and live games now appear inside lessons for every area, including firewalls, packet routing, CSS and SQL. Hints now jog your memory one step at a time, notes are organised notebooks that hide an answer while you are being tested on it, and a weekly summary gives you a 3 minute catch up on what you keep mixing up. Also new: a Spotify player, text size, a dyslexia friendly font, read aloud, review reminders, calmer lesson screens, a new loading screen and kinder streaks with a weekly rest day.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Setup.1.6.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Setup.1.6.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.6.0/ORBIT.Academy.Portable.1.6.0.exe",
-  "size": 107285407,
-  "sha512": "NLjwwlW168MnXyOVqX2IIZ3tzXOnfPaQLOYVF7aXQ455eKlW6UAzZavclVPv6IcGd/vYa1flckoSalP+2b5QEQ==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.6.0"
+  "version": "1.7.0",
+  "date": "2026-12-01T00:08:01.311Z",
+  "notes": "Lua and FiveM now go all the way to expert. The Lua topic has two new stages after the final challenge, so your progress is untouched. Lua in depth covers metatables and inheritance, any number of arguments, string patterns, custom sorting, error objects, coroutines, fast string building, local caching and weak tables. FiveM in depth covers state bags, exports, NUI menus, cooldowns against event spam, cleaning up when players leave, smart sleep loops, spawning on the server, promises with Citizen.Await, Lua 5.4 manifests and KVP. The FiveM practice server has five new expert missions. And there is a Lua mastery challenge: four real Lua tasks that must pass tests, then a FiveM resource to secure, with no timer and no lives.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.7.0/ORBIT.Academy.Setup.1.7.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.7.0/ORBIT.Academy.Setup.1.7.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.7.0/ORBIT.Academy.Portable.1.7.0.exe",
+  "size": 107297645,
+  "sha512": "wCPBpRSOcOnTa1UO9IjFA/afsGc1ykii6wX6PwLFLJRmaJ/I1y5hk1rcJm00gyTlQL1TNHTWEf4EF0BwR0uQOQ==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.7.0"
 }
