@@ -2,7 +2,7 @@
 
 ORBIT, ORBIT Academy, ORBIT Code, KASTT accounts and the ORBIT Discord application. Created by Outkastt.
 
-Last updated 17 November 2026
+Last updated 1 December 2026
 
 ## The short version
 
@@ -41,6 +41,7 @@ If Discord is running, the apps send your current activity (such as the topic yo
 - Update checks to fivemkastt.com, which return the latest version number. Your web address (IP) is seen by our host, Cloudflare, as with any website visit.
 - Downloading installers from GitHub, and installing apps through Windows Package Manager, when you choose to.
 - Opening links in your web browser when you click them.
+- In ORBIT Academy, the music player controls the Spotify app on your computer using the standard media keys. When you add a playlist, the app asks open.spotify.com for its name and cover picture. Nothing else is sent to Spotify, and nothing passes through our servers. Spotify handles that request under its own privacy policy.
 
 There is no analytics, crash reporting or advertising tracking in the apps.
 

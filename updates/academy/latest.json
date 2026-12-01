@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.8.1",
-  "date": "2026-12-01T00:32:36.557Z",
-  "notes": "The FiveM practice server now guides you more: every beginner mission has a step by step list, and when your code breaks it explains what went wrong in plain English, shows the exact line and can jump straight to it. Failed checks now come with a tip. The brain map no longer has a gap down the middle, area labels no longer pile on top of each other, and the bottom bar no longer overlaps the shortcuts.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.1/ORBIT.Academy.Setup.1.8.1.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.1/ORBIT.Academy.Setup.1.8.1.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.1/ORBIT.Academy.Portable.1.8.1.exe",
-  "size": 107315508,
-  "sha512": "XmFkIWTzqJ0XdrM2yA0QLh4VsYXo0xLxoFw5N0QjX7s5anqFH98Yq4k/E0KQTaNn0JEiyMZPZrrwB7J1t81Q+A==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.8.1"
+  "version": "1.8.2",
+  "date": "2026-12-01T01:02:48.045Z",
+  "notes": "Quieter sound: the effects are gone apart from a soft click on buttons, and the background music is unchanged. The About panel now lists every open source library the app uses, and the app, licence and FiveM practice server now say clearly that ORBIT is independent and not affiliated with or endorsed by Rockstar Games, Take-Two Interactive or Cfx.re.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.2/ORBIT.Academy.Setup.1.8.2.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.2/ORBIT.Academy.Setup.1.8.2.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.2/ORBIT.Academy.Portable.1.8.2.exe",
+  "size": 107329598,
+  "sha512": "m+rsB3TqjnzfhL2GKhXA6dG+PTbxppWbvyaBgw/6aiPHIeUDwDmcfp7gq9ryuDR2RVpx5VZKKP7arEUAf1hLPg==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.8.2"
 }

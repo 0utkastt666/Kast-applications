@@ -2,7 +2,7 @@
 
 ORBIT, ORBIT Academy, ORBIT Code, KASTT accounts and the ORBIT Discord application. Created by Outkastt.
 
-Last updated 17 November 2026
+Last updated 1 December 2026
 
 ## Who we are and what this covers
 
@@ -44,7 +44,7 @@ If Discord is running on your computer, the apps can show what you are learning 
 
 ORBIT can install third party applications through Windows Package Manager (winget) and run maintenance commands you choose. Those applications come from their own publishers under their own terms, and you are responsible for what you choose to install or run.
 
-The learning guides link to websites we do not control. We are not responsible for their content. Product names and logos shown in the apps belong to their owners and are used only to identify those products.
+The learning guides link to websites we do not control. We are not responsible for their content. Product names and logos shown in the apps belong to their owners and are used only to identify those products. The apps are independent and are not affiliated with, endorsed by or sponsored by Rockstar Games, Take-Two Interactive or Cfx.re. Grand Theft Auto, GTA and FiveM are trademarks of their respective owners. The FiveM practice server in ORBIT Academy is a learning simulator, not FiveM itself.
 
 ## Updates and changes
 

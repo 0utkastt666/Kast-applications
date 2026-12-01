@@ -22,7 +22,7 @@ Windows may show "Windows protected your PC" because the apps are not code signe
 
 ## Licence
 
-The apps are proprietary software. Using them means you accept the licence in `LICENSE.txt`, which is also shown in the installer and in each app under About. Third party open source notices ship with each app.
+The apps are proprietary software. Using them means you accept the licence in `LICENSE.txt`, which is also shown in the installer and in each app under About. Third party open source notices ship with each app. The apps are independent and are not affiliated with or endorsed by Rockstar Games, Take-Two Interactive or Cfx.re.
 
 ## For the maintainer
 
