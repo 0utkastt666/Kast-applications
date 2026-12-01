@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.9.1",
-  "date": "2026-12-01T04:06:59.999Z",
-  "notes": "Updates and installs from the More apps button now use your KASTT account, so only people who own an app can download it. Stay signed in to keep getting updates.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.1/ORBIT.Academy.Setup.1.9.1.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.1/ORBIT.Academy.Setup.1.9.1.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.1/ORBIT.Academy.Portable.1.9.1.exe",
-  "size": 107333057,
-  "sha512": "A+4kRThpANsN0BgEJp+UoVepibctQ1hCcyOPeKraWQ9WRe9JGGthplqDFIo1k+kuemJAsJXS+myFLFW3o5B1gA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.9.1"
+  "version": "1.9.2",
+  "date": "2026-12-01T04:30:03.427Z",
+  "notes": "New ways to learn: pick Watch, Read or Do for each lesson, a three step hint ladder, your quiz mistakes come back in daily review, a calmer focus mode with short pauses, and story mode with two campaigns, Space station and Heist crew. Find them under Learning comfort.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.2/ORBIT.Academy.Setup.1.9.2.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.2/ORBIT.Academy.Setup.1.9.2.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.2/ORBIT.Academy.Portable.1.9.2.exe",
+  "size": 107338092,
+  "sha512": "ntrGeDiS6vrmbKlsML2lo6P7o4MdSEYUF1T/8DaHmbhe/zU4BkHsbN9dZR/V6HHw2RlpgLOOYlXloPHUSz1fxA==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.9.2"
 }
