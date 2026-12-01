@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.8.0",
-  "date": "2026-12-01T00:23:18.487Z",
-  "notes": "Web development and security now go all the way to expert. HTML, CSS, HTTP, React, Node.js, JavaScript, web security, cryptography, security fundamentals and penetration testing each gain an in depth stage after their final boss, so your progress is untouched. New mastery challenges you clear by building real things: an accessible HTML page and form checked live, CSS layouts checked on a wide screen and a phone sized one, JavaScript that has to pass tests, and real defences against XSS, path traversal, open redirects and SSRF. The FiveM practice server and other Dojo pages also got a tidier layout, including clearer health bars.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.0/ORBIT.Academy.Setup.1.8.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.0/ORBIT.Academy.Setup.1.8.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.0/ORBIT.Academy.Portable.1.8.0.exe",
-  "size": 107313113,
-  "sha512": "wXcm4EGJi9Kv+wPbYsm7fIiVuJn74bOpDm0GX9cf2LnfKdA7RB4NxktSaYwIra3orTtPQ0u3hUR1iwLwvnuJjQ==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.8.0"
+  "version": "1.8.1",
+  "date": "2026-12-01T00:32:36.557Z",
+  "notes": "The FiveM practice server now guides you more: every beginner mission has a step by step list, and when your code breaks it explains what went wrong in plain English, shows the exact line and can jump straight to it. Failed checks now come with a tip. The brain map no longer has a gap down the middle, area labels no longer pile on top of each other, and the bottom bar no longer overlaps the shortcuts.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.1/ORBIT.Academy.Setup.1.8.1.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.1/ORBIT.Academy.Setup.1.8.1.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.1/ORBIT.Academy.Portable.1.8.1.exe",
+  "size": 107315508,
+  "sha512": "XmFkIWTzqJ0XdrM2yA0QLh4VsYXo0xLxoFw5N0QjX7s5anqFH98Yq4k/E0KQTaNn0JEiyMZPZrrwB7J1t81Q+A==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.8.1"
 }
