@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.7.0",
-  "date": "2026-12-01T00:08:01.311Z",
-  "notes": "Lua and FiveM now go all the way to expert. The Lua topic has two new stages after the final challenge, so your progress is untouched. Lua in depth covers metatables and inheritance, any number of arguments, string patterns, custom sorting, error objects, coroutines, fast string building, local caching and weak tables. FiveM in depth covers state bags, exports, NUI menus, cooldowns against event spam, cleaning up when players leave, smart sleep loops, spawning on the server, promises with Citizen.Await, Lua 5.4 manifests and KVP. The FiveM practice server has five new expert missions. And there is a Lua mastery challenge: four real Lua tasks that must pass tests, then a FiveM resource to secure, with no timer and no lives.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.7.0/ORBIT.Academy.Setup.1.7.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.7.0/ORBIT.Academy.Setup.1.7.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.7.0/ORBIT.Academy.Portable.1.7.0.exe",
-  "size": 107297645,
-  "sha512": "wCPBpRSOcOnTa1UO9IjFA/afsGc1ykii6wX6PwLFLJRmaJ/I1y5hk1rcJm00gyTlQL1TNHTWEf4EF0BwR0uQOQ==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.7.0"
+  "version": "1.8.0",
+  "date": "2026-12-01T00:23:18.487Z",
+  "notes": "Web development and security now go all the way to expert. HTML, CSS, HTTP, React, Node.js, JavaScript, web security, cryptography, security fundamentals and penetration testing each gain an in depth stage after their final boss, so your progress is untouched. New mastery challenges you clear by building real things: an accessible HTML page and form checked live, CSS layouts checked on a wide screen and a phone sized one, JavaScript that has to pass tests, and real defences against XSS, path traversal, open redirects and SSRF. The FiveM practice server and other Dojo pages also got a tidier layout, including clearer health bars.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.0/ORBIT.Academy.Setup.1.8.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.0/ORBIT.Academy.Setup.1.8.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.0/ORBIT.Academy.Portable.1.8.0.exe",
+  "size": 107313113,
+  "sha512": "wXcm4EGJi9Kv+wPbYsm7fIiVuJn74bOpDm0GX9cf2LnfKdA7RB4NxktSaYwIra3orTtPQ0u3hUR1iwLwvnuJjQ==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.8.0"
 }
