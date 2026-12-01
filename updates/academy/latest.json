@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.13.0",
-  "date": "2026-12-01T05:30:53.626Z",
-  "notes": "A new look, a simpler top bar with five tabs, and clearer wording all over the Learn panel.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.13.0/ORBIT.Academy.Setup.1.13.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.13.0/ORBIT.Academy.Setup.1.13.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.13.0/ORBIT.Academy.Portable.1.13.0.exe",
-  "size": 107356042,
-  "sha512": "8bxhZqZRoJF9o+UCBhRw8olFeoU7ZqlNL3gCnAVjhOasXtTk+z2BZCgsrjgNghLbduwtjU0n2MkrUlUmuuqEQw==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.13.0"
+  "version": "1.14.0",
+  "date": "2026-12-01T05:40:05.622Z",
+  "notes": "Weekly quests with a chest, titles, profile frames and unlockable colour themes, topic medals, and friend duels on the daily challenge.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.0/ORBIT.Academy.Setup.1.14.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.0/ORBIT.Academy.Setup.1.14.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.0/ORBIT.Academy.Portable.1.14.0.exe",
+  "size": 107364108,
+  "sha512": "uxd5XtTHg51LUZfmJbc2Yh10GUf6h7qqAsEQTAVG97jshn+N8LfwaM3unYkJMlRnmyx6wAoS9yQ9TLe+5pnV1w==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.14.0"
 }
