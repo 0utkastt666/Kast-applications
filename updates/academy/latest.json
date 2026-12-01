@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.8.2",
-  "date": "2026-12-01T01:02:48.045Z",
-  "notes": "Quieter sound: the effects are gone apart from a soft click on buttons, and the background music is unchanged. The About panel now lists every open source library the app uses, and the app, licence and FiveM practice server now say clearly that ORBIT is independent and not affiliated with or endorsed by Rockstar Games, Take-Two Interactive or Cfx.re.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.2/ORBIT.Academy.Setup.1.8.2.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.2/ORBIT.Academy.Setup.1.8.2.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.8.2/ORBIT.Academy.Portable.1.8.2.exe",
-  "size": 107329598,
-  "sha512": "m+rsB3TqjnzfhL2GKhXA6dG+PTbxppWbvyaBgw/6aiPHIeUDwDmcfp7gq9ryuDR2RVpx5VZKKP7arEUAf1hLPg==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.8.2"
+  "version": "1.9.0",
+  "date": "2026-12-01T02:23:33.205Z",
+  "notes": "ORBIT apps are moving to a one time purchase. Sign in with your free KASTT account to keep using them. When paid mode starts you get 7 days free, then each app is a one time purchase with every update included, or unlock it with a gift code. Also a quieter sound, an updated licence and full open source credits.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.0/ORBIT.Academy.Setup.1.9.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.0/ORBIT.Academy.Setup.1.9.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.9.0/ORBIT.Academy.Portable.1.9.0.exe",
+  "size": 107333171,
+  "sha512": "2rPkW9s+VOigZGWfkt/Row9hwRhjGOyp23AfPMYVs55KRl65AWtmuLLu18zIkeqK08hLNbPVR8pixSqK9tEaLw==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.9.0"
 }
