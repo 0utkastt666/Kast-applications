@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.10.0",
-  "date": "2026-12-01T05:01:09.736Z",
-  "notes": "New name: KASTT ORBIT. A Help button in the bottom corner for questions, bug reports and a list of every update. If something breaks the app can send the error to Outkastt, only if you say yes. The account menu shows what you own.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.10.0/ORBIT.Academy.Setup.1.10.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.10.0/ORBIT.Academy.Setup.1.10.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.10.0/ORBIT.Academy.Portable.1.10.0.exe",
-  "size": 107341495,
-  "sha512": "23ZCEzg2se7KQpyf0ZDfn0O95llMjC8KF4OgnQsBu4ot/bHptaPNuxQzvCMBELPQUhPr3QUH4osbKLhh9yBGGA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.10.0"
+  "version": "1.11.0",
+  "date": "2026-12-01T05:08:45.327Z",
+  "notes": "New tabs: Paths, Arcade, Workshop, Review and Progress. Earn certificates, play a daily challenge, make flashcards, use a study timer, pick a colour theme, and your progress now saves to your KASTT account.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.11.0/ORBIT.Academy.Setup.1.11.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.11.0/ORBIT.Academy.Setup.1.11.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.11.0/ORBIT.Academy.Portable.1.11.0.exe",
+  "size": 107352627,
+  "sha512": "ypfwCnu3R3BVjMcRW32h926/zH/IyseW66afF3EKxcOQ+1hIfrzrmgVfYpqdojV6y+OjJknz8ZaxnlCru+vb/Q==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.11.0"
 }
