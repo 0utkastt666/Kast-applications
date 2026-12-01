@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.14.0",
-  "date": "2026-12-01T05:40:05.622Z",
-  "notes": "Weekly quests with a chest, titles, profile frames and unlockable colour themes, topic medals, and friend duels on the daily challenge.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.0/ORBIT.Academy.Setup.1.14.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.0/ORBIT.Academy.Setup.1.14.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.0/ORBIT.Academy.Portable.1.14.0.exe",
-  "size": 107364108,
-  "sha512": "uxd5XtTHg51LUZfmJbc2Yh10GUf6h7qqAsEQTAVG97jshn+N8LfwaM3unYkJMlRnmyx6wAoS9yQ9TLe+5pnV1w==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.14.0"
+  "version": "1.14.1",
+  "date": "2026-12-01T06:55:26.827Z",
+  "notes": "Fixes the brain map freezing when you point at one of the glowing topics.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.1/ORBIT.Academy.Setup.1.14.1.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.1/ORBIT.Academy.Setup.1.14.1.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.1/ORBIT.Academy.Portable.1.14.1.exe",
+  "size": 107362099,
+  "sha512": "W80pMX3P/zJBzElrS+V9VsouFZ6XNelf/MHnRd4qzfrcRRm8LNXATmpdvtrmKSoNcorJY7GuWn9wf38GJApNUw==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.14.1"
 }
