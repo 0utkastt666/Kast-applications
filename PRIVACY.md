@@ -59,7 +59,7 @@ There is no analytics, crash reporting or advertising tracking in the apps.
 
 ## Cookies
 
-The website sets one cookie when you sign in, to keep you signed in for up to 30 days. It is essential for the account to work. We do not use advertising or analytics cookies for your account. Stripe’s checkout page sets its own cookies, needed for payments and fraud prevention.
+kasttorbit.com and fivemkastt.com each set one cookie when you sign in there, to keep you signed in for up to 30 days. It is essential for the account to work. We do not use advertising or analytics cookies for your account. Stripe’s checkout page sets its own cookies, needed for payments and fraud prevention.
 
 ## Who we share it with
 
@@ -73,7 +73,7 @@ Gift codes are stored only in scrambled (hashed) form, so the codes themselves c
 
 ## Your rights
 
-Under the GDPR you can ask to access, correct, export or delete your data, or object to how it is used. Most of this you can do yourself on the [Account page](https://fivemkastt.com/account/). For anything else, contact us below. You can also complain to the Data Protection Commission in Ireland at [dataprotection.ie](https://www.dataprotection.ie), or to the data protection authority where you live.
+Under the GDPR you can ask to access, correct, export or delete your data, or object to how it is used. Most of this you can do yourself on the [Account page](https://kasttorbit.com/account/). For anything else, contact us below. You can also complain to the Data Protection Commission in Ireland at [dataprotection.ie](https://www.dataprotection.ie), or to the data protection authority where you live.
 
 ## Children
 
@@ -85,4 +85,4 @@ If we change what we collect or how we use it, we will update this page and the 
 
 ## Contact
 
-The controller of your data is Outkastt, a sole trader in Ireland trading as KASTT. Privacy questions or requests: join the KASTT Discord from [fivemkastt.com](https://fivemkastt.com) and message the team.
+The controller of your data is Outkastt, a sole trader in Ireland trading as KASTT. Privacy questions or requests: join the [KASTT Discord](https://discord.gg/bnbzwtfwSu) and message the team.

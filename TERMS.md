@@ -6,7 +6,7 @@ Last updated 1 December 2026
 
 ## Who we are and what this covers
 
-ORBIT, ORBIT Academy and ORBIT Code (together "the apps") and the KASTT account at fivemkastt.com are made by Outkastt, a sole trader in Ireland trading as KASTT ("we", "us"). These terms cover the apps, your account, buying the apps, and the ORBIT application on Discord that shows your activity.
+ORBIT, ORBIT Academy and ORBIT Code (together "the apps") and the KASTT account at kasttorbit.com are made by Outkastt, a sole trader in Ireland trading as KASTT ("we", "us"). These terms cover the apps, your account, buying the apps, and the ORBIT application on Discord that shows your activity.
 
 By installing the apps, creating an account, buying a licence or using the ORBIT Discord application you agree to these terms. If you do not agree, please do not use them.
 
@@ -28,13 +28,13 @@ To use a paid app you need:
 * a free KASTT account, signed in inside the app
 * an internet connection at least once every 14 days, so the app can check your licence. If it has not been able to check for 14 days, it asks you to go online before it opens again.
 
-Free period: until launch day the apps are free. From launch day, everyone who is signed in gets 30 more free days. After that, an app you have not bought or redeemed shows a Buy Now screen instead of opening.
+Free period: until 8 December 2026, everyone who signs in can use the apps for free. After that, an app you have not bought or unlocked with a gift code shows a Buy Now screen instead of opening.
 
 Refunds: you can get a full refund within 14 days of buying, for any reason. Ask through the link in your Stripe receipt or contact us. When a purchase is refunded or charged back, the licence it gave is removed.
 
 If an app is faulty or does not work as described, you also have rights under the Consumer Rights Act 2022 (Ireland) and the consumer law where you live, including a repair, a replacement or a refund. Nothing in these terms affects those rights.
 
-Gift codes unlock the apps they name on the KASTT account that redeems them. Each code works once, has no cash value, cannot be exchanged for money and must not be resold. If a code has an expiry date, you are told it when the code is given to you.
+Gift codes unlock the apps they name on the KASTT account that redeems them. A code is either for one person, or shared by us with a group, where each account can use it once. We can switch a shared code off or limit how many people can use it; that never removes apps already unlocked with it. Codes have no cash value, cannot be exchanged for money and must not be resold. If a code has an expiry date or a use limit, you are told when the code is given to you.
 
 If we ever stop running the licence check, we will release an update that lets the apps you own keep working without it.
 
@@ -50,7 +50,7 @@ Unless the law allows it regardless of these terms, you must not:
 * copy, modify, decompile or reverse engineer the apps, or remove any copyright or licence notice
 * share testing passwords or early access downloads that were given to you privately
 * use the hacking labs, security lessons or anything you learn from them against any system, network or account you do not own or do not have written permission to test
-* abuse, overload or try to break into fivemkastt.com, its sign in system or other users’ accounts
+* abuse, overload or try to break into kasttorbit.com, fivemkastt.com, their sign in system or other users’ accounts
 
 ## Security labs
 
@@ -92,4 +92,4 @@ These terms are governed by the laws of Ireland, and the courts of Ireland have 
 
 ## Contact
 
-The apps and KASTT accounts are provided by Outkastt, a sole trader in Ireland trading as KASTT. Questions about these terms or a purchase: join the KASTT Discord from [fivemkastt.com](https://fivemkastt.com) and message the team.
+The apps and KASTT accounts are provided by Outkastt, a sole trader in Ireland trading as KASTT. Questions about these terms or a purchase: join the [KASTT Discord](https://discord.gg/bnbzwtfwSu) and message the team.
