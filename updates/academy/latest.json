@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.14.2",
-  "date": "2026-12-03T05:20:05.003Z",
-  "notes": "Fixed links opening File Explorer instead of your browser, for signing in, buying and updating.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.2/ORBIT.Academy.Setup.1.14.2.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.2/ORBIT.Academy.Setup.1.14.2.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.2/ORBIT.Academy.Portable.1.14.2.exe",
-  "size": 107363321,
-  "sha512": "f+ZcGe7DxxpmMAQ5WkUrPHETIBlCVvbOGjXPhy5yuUbfeu8RFGRIBKlMZpb+W0Yz5b5C4MaNk3vh3cxSLrsqKA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.14.2"
+  "version": "1.14.3",
+  "date": "2026-12-03T05:37:26.730Z",
+  "notes": "The sign in screen now shows an Update button when an update is out, plus a copy the link button for signing in.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.3/ORBIT.Academy.Setup.1.14.3.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.3/ORBIT.Academy.Setup.1.14.3.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.3/ORBIT.Academy.Portable.1.14.3.exe",
+  "size": 107364280,
+  "sha512": "NC7xWhTG5xyduIMcqgDf7MdDhbkX+zjkNuHo6kKDfDcOg1n8nHHmGULOzJQDe70Au99GQYMzy9N0rwytUCjIHg==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.14.3"
 }

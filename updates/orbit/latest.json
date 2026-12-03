@@ -1,13 +1,13 @@
 {
   "app": "orbit",
   "name": "ORBIT",
-  "version": "1.5.1",
-  "date": "2026-12-03T05:20:17.633Z",
-  "notes": "Fixed links opening File Explorer instead of your browser, for signing in, buying and updating.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.1/ORBIT.Setup.1.5.1.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.1/ORBIT.Setup.1.5.1.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.1/ORBIT.Portable.1.5.1.exe",
-  "size": 101302300,
-  "sha512": "WTZNw0l5MtKDkMKxUL74PfMj87F551pzIZxL8Sya2d6vvbAeO65ZnrMhFuVgMS3z8MR1+ksbpkCYBJf2zmRbYA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/orbit_v1.5.1"
+  "version": "1.5.2",
+  "date": "2026-12-03T05:37:43.380Z",
+  "notes": "The sign in screen now shows an Update button when an update is out, plus a copy the link button for signing in.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.2/ORBIT.Setup.1.5.2.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.2/ORBIT.Setup.1.5.2.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.2/ORBIT.Portable.1.5.2.exe",
+  "size": 101302918,
+  "sha512": "Mpn6nUdB3XuhCK/qn4cSMwn6x3+4qLJjxDCwRbUxDaleXhl3WbMN8ga7lyQWevVKj3BXc5W5yhcfPi1fDVJ7cA==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/orbit_v1.5.2"
 }
