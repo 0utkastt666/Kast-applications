@@ -1,13 +1,13 @@
 {
   "app": "orbit",
   "name": "ORBIT",
-  "version": "1.5.2",
-  "date": "2026-12-03T05:37:43.380Z",
-  "notes": "The sign in screen now shows an Update button when an update is out, plus a copy the link button for signing in.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.2/ORBIT.Setup.1.5.2.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.2/ORBIT.Setup.1.5.2.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.2/ORBIT.Portable.1.5.2.exe",
-  "size": 101302918,
-  "sha512": "Mpn6nUdB3XuhCK/qn4cSMwn6x3+4qLJjxDCwRbUxDaleXhl3WbMN8ga7lyQWevVKj3BXc5W5yhcfPi1fDVJ7cA==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/orbit_v1.5.2"
+  "version": "1.6.0",
+  "date": "2026-12-03T08:26:50.704Z",
+  "notes": "New NOTES tab: your notes as pages with headings, lists, checklists, code, a live preview, pasted screenshots and quiz cards.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.6.0/ORBIT.Setup.1.6.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.6.0/ORBIT.Setup.1.6.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.6.0/ORBIT.Portable.1.6.0.exe",
+  "size": 101311760,
+  "sha512": "9VnxJrxrNtiMrrOlmVJltqrs1fNcmyh6RX1SsfePYpEvcaOYnj0z4yJYrAlK48JuNVCsa+WIlCp0sodGtdMzXQ==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/orbit_v1.6.0"
 }
