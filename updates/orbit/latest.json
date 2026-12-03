@@ -1,13 +1,13 @@
 {
   "app": "orbit",
   "name": "ORBIT",
-  "version": "1.5.0",
-  "date": "2026-12-01T05:01:21.720Z",
-  "notes": "New name: KASTT ORBIT. A Help button in the bottom corner for questions, bug reports and a list of every update. If something breaks the app can send the error to Outkastt, only if you say yes. The account menu shows what you own.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.0/ORBIT.Setup.1.5.0.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.0/ORBIT.Setup.1.5.0.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.0/ORBIT.Portable.1.5.0.exe",
-  "size": 101301253,
-  "sha512": "2VydGUgMLmMT7Q5/0wpg+OjFWmG4IRl2gUrll06gL/R+y5aBJojikj42amf2Zewv1AB1HrOeJi0AGYj5DzsxGw==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/orbit_v1.5.0"
+  "version": "1.5.1",
+  "date": "2026-12-03T05:20:17.633Z",
+  "notes": "Fixed links opening File Explorer instead of your browser, for signing in, buying and updating.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.1/ORBIT.Setup.1.5.1.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.1/ORBIT.Setup.1.5.1.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/orbit_v1.5.1/ORBIT.Portable.1.5.1.exe",
+  "size": 101302300,
+  "sha512": "WTZNw0l5MtKDkMKxUL74PfMj87F551pzIZxL8Sya2d6vvbAeO65ZnrMhFuVgMS3z8MR1+ksbpkCYBJf2zmRbYA==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/orbit_v1.5.1"
 }
