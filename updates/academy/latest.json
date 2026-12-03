@@ -1,13 +1,13 @@
 {
   "app": "academy",
   "name": "ORBIT Academy",
-  "version": "1.14.3",
-  "date": "2026-12-03T05:37:26.730Z",
-  "notes": "The sign in screen now shows an Update button when an update is out, plus a copy the link button for signing in.",
-  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.3/ORBIT.Academy.Setup.1.14.3.exe",
-  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.3/ORBIT.Academy.Setup.1.14.3.exe",
-  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.14.3/ORBIT.Academy.Portable.1.14.3.exe",
-  "size": 107364280,
-  "sha512": "NC7xWhTG5xyduIMcqgDf7MdDhbkX+zjkNuHo6kKDfDcOg1n8nHHmGULOzJQDe70Au99GQYMzy9N0rwytUCjIHg==",
-  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.14.3"
+  "version": "1.15.0",
+  "date": "2026-12-03T08:15:34.384Z",
+  "notes": "New Notes page for your course notes: notebooks, sections, a page per lesson, live preview, pasted screenshots and flashcards that go into Review.",
+  "url": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.15.0/ORBIT.Academy.Setup.1.15.0.exe",
+  "setup": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.15.0/ORBIT.Academy.Setup.1.15.0.exe",
+  "portable": "https://github.com/0utkastt666/Kast-applications/releases/download/academy_v1.15.0/ORBIT.Academy.Portable.1.15.0.exe",
+  "size": 107374334,
+  "sha512": "rUyaUQP5nyzWahMBKMK/i3wUYlK3dKCTlTF7e3ylw6B8XcvuLSvpRdlGC5n1oGglPazRDBngH/80q5HwGO2mpA==",
+  "page": "https://github.com/0utkastt666/Kast-applications/releases/tag/academy_v1.15.0"
 }
